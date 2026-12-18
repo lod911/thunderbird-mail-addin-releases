@@ -1,3 +1,18 @@
 {
-  "addons": {}
+  "addons": {
+    "mail-addin@lod911": {
+      "updates": [
+        {
+          "version": "0.0.1",
+          "update_link": "https://raw.githubusercontent.com/lod911/thunderbird-mail-addin-releases/main/releases/thunderbird-mail-addin-0.0.1.xpi",
+          "update_hash": "sha256:34d62d2822afd30b3d5f9fdf0ec6db03f1bddebf7cf16ad05bd9c9d91a4d3a85",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "153.0"
+            }
+          }
+        }
+      ]
+    }
+  }
 }

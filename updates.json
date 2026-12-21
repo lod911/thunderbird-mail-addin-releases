@@ -41,6 +41,16 @@
               "strict_min_version": "153.0"
             }
           }
+        },
+        {
+          "version": "1.1.0",
+          "update_link": "https://raw.githubusercontent.com/lod911/thunderbird-mail-addin-releases/main/releases/thunderbird-mail-addin-1.1.0.xpi",
+          "update_hash": "sha256:927cc9cfcffa0adbd38d351726cb06f715aeae3a6d70fe21c800b921eb5cb2c9",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "153.0"
+            }
+          }
         }
       ]
     }

@@ -1,5 +1,13 @@
 [
   {
+    "version": "2.2.2",
+    "date": "2026-12-24",
+    "changes": [
+      "Die Einstellungen haben neu die Lasche «Über»: Version, Urhebervermerk und Lizenz. Linus-Mail ist freie Software unter der GNU General Public License, Version 3 oder später.",
+      "Updates und der Change-Log kommen neu aus dem Hauptrepository auf GitHub. Diese Version braucht es, damit spätere Updates ankommen."
+    ]
+  },
+  {
     "version": "2.2.1",
     "date": "2026-12-23",
     "changes": [
